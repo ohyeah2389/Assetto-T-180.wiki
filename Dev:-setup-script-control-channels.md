@@ -1,0 +1,24 @@
+The setup menu of the car uses CSP's custom setup item system to pass values to the scripting engine to modify parameters in the steering controller code, FFB code, and other places. Here is the list of channels that are used:
+
+0. FFB Gain
+1. FFB Smoothing
+2. FFB Front Angle Gain
+3. FFB Front Slip Gain
+4. FFB Rear Angle Gain
+5. FFB Rear Slip Gain
+6. FFB Lateral G Effect
+7. SteerCtrl Yaw Rate Power
+8. SteerCtrl Yaw Rate Damping
+9. Not Used
+10. Not Used
+11. Not Used
+12. Not Used
+13. SteerCtrl Wheel Servo Power
+14. Not Used
+15. Not Used
+16. Not Used
+17. Not Used
+18. Not Used
+19. Not Used
+20. Steering Wheel Rotation Range
+21. Steering Wheel Bumpstop Power
