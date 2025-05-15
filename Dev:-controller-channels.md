@@ -1,0 +1,22 @@
+The car makes heavy use of CSP's controller input system to feed inputs to the wheel steering system, graphics controller, and other places. Below is the list of the controller channels in use:
+
+0. LF Steer Rod 1
+1. LF Steer Rod 2
+2. RF Steer Rod 1
+3. RF Steer Rod 2
+4. LR Steer Rod 1
+5. LR Steer Rod 2
+6. RR Steer Rod 1
+7. RR Steer Rod 2
+8. Turbine Throttle (remap so that minThrottle input = 0 output)
+9. Turbine Thrust (inputs: 0 to 1)
+10. Turbine RPM (inputs: 0 to 18000)
+11. Turbine Fuel Pump On/Off
+12. Turbine Afterburner Throttle
+13. Secondary Turbine Throttle (remap so that minThrottle input = 0 output)
+14. Secondary Turbine Thrust (inputs: 0 to 1)
+15. Secondary Turbine RPM (inputs: 0 to 20000)
+16. Secondary Turbine Fuel Pump On/Off
+17. Secondary Turbine Afterburner Throttle
+18. Turbine Damage (inputs: 0 to 1)
+19. Secondary Turbine Damage (inputs: 0 to 1)
