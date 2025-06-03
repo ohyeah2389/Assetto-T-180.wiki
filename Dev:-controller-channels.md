@@ -20,3 +20,4 @@ The car makes heavy use of CSP's controller input system to feed inputs to the w
 17. Secondary Turbine Afterburner Throttle
 18. Turbine Damage (inputs: 0 to 1)
 19. Secondary Turbine Damage (inputs: 0 to 1)
+20. Protocar 4WS Strength/Polarity
