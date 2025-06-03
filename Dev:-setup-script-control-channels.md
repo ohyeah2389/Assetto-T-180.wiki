@@ -9,7 +9,7 @@ The setup menu of the car uses CSP's custom setup item system to pass values to 
 6. FFB Lateral G Effect
 7. SteerCtrl Yaw Rate Power
 8. SteerCtrl Yaw Rate Damping
-9. Not Used
+9. Protocar 4WS Strength/Polarity
 10. Not Used
 11. Not Used
 12. Not Used
