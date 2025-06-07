@@ -18,7 +18,7 @@ The base folder contains common files that every car will use, such as the suspe
 * `tyres.ini`
 * `tire_*.lut`
 * `suspensions.ini`
-* `setup.ini` or any LUT referenced by it
+* `setup.ini` or any LUT referenced by it, though an exception is made for Protocars to hide T-180 specific options
 
 You can partially override INI files by creating a `basename.addon.ini` file containing only the sections and their key-value pairs you want to override. Note that this only strictly supports classical INI files, not Ilja's INIpp extended files, so `ext_config.ini`s might not reliably work. For example, I've done this to change some values for the Proto cars' tire physics while carrying over all the other attributes so that changes to the base tire model config will propagate to the Proto cars.
 
