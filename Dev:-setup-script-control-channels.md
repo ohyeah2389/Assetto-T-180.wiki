@@ -7,18 +7,18 @@ The setup menu of the car uses CSP's custom setup item system to pass values to 
 4. FFB Rear Angle Gain
 5. FFB Rear Slip Gain
 6. FFB Lateral G Effect
-7. SteerCtrl Yaw Rate Power
-8. SteerCtrl Yaw Rate Damping
+7. Steer Control Yaw Rate Power
+8. Steer Control Yaw Rate Damping
 9. Protocar 4WS Strength/Polarity
-10. Not Used
-11. Not Used
-12. Not Used
-13. SteerCtrl Wheel Servo Power
-14. Not Used
+10. Corner Control Front Gain
+11. Corner Control Rear Gain
+12. Corner Control Curve
+13. Steer Control Wheel Servo Power
+14. Corner Control Yaw Power Multiplier
 15. Not Used
 16. Not Used
 17. Not Used
 18. Not Used
 19. Not Used
 20. Steering Wheel Rotation Range
-21. Steering Wheel Bumpstop Power
+21. Steering Wheel Bumpstop Strength
