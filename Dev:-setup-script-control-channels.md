@@ -14,8 +14,8 @@ The setup menu of the car uses CSP's custom setup item system to pass values to 
 11. Corner Control Rear Gain
 12. Corner Control Curve
 13. Steer Control Wheel Servo Power
-14. Corner Control Yaw Power Multiplier
-15. Not Used
+14. Steer Control Wheel Servo Damping
+15. Corner Control Yaw Power Multiplier
 16. Not Used
 17. Not Used
 18. Not Used
