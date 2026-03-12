@@ -23,3 +23,7 @@ The car makes heavy use of CSP's controller input system to feed inputs to the w
 20. Protocar 4WS Strength/Polarity
 21. Turbine Core Heat (max of all turbines)
 22. Turbine Chassis Heat (max of all turbines)
+23. LF Active Ride Height
+23. RF Active Ride Height
+23. LR Active Ride Height
+23. RR Active Ride Height
