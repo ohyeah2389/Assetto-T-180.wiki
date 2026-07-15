@@ -19,6 +19,6 @@ The setup menu of the car uses CSP's custom setup item system to pass values to 
 16. v1 Steer Control Wheel Servo Limit
 17. v1 Steer Control Inversion Assist
 18. Steering Controller Model Selector
-19. Not Used
+19. v2 Steer Control Front Steer Gain
 20. Steering Wheel Rotation Range
 21. Steering Wheel Bumpstop Strength
