@@ -18,7 +18,7 @@ The setup menu of the car uses CSP's custom setup item system to pass values to 
 15. Corner Control Yaw Power Multiplier
 16. Steer Control Wheel Servo Limit
 17. Steer Control Inversion Assist
-18. Not Used
+18. Steering Controller Type Selector
 19. Not Used
 20. Steering Wheel Rotation Range
 21. Steering Wheel Bumpstop Strength
